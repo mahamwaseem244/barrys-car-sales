@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle Enquiry - Barry's Car Sales</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="shadow-header">
+    <div class="shadow-topbar">
+      <div class="brand-group">
+        <div class="brand-logo-link">
+          <svg class="brand-logo-svg" viewBox="0 0 64 40" width="46" height="29" aria-hidden="true" focusable="false">
+            <path d="M12 24l5-10c1-2 3-3 5-3h20c2 0 4 1 5 3l5 10h4v8h-5a6 6 0 0 1-12 0H21a6 6 0 0 1-12 0H4v-8h8zm6-2h28l-3.5-7h-21L18 22z" fill="currentColor" />
+            <circle cx="15" cy="32" r="3.5" fill="#111315" />
+            <circle cx="49" cy="32" r="3.5" fill="#111315" />
+          </svg>
+          <span class="brand-title">Barry's Car Sales</span>
+        </div>
+        <span class="brand-subtitle">Local quality used cars at sensible prices</span>
+      </div>
+      <div class="header-controls">
+        <nav aria-label="Main navigation">
+          <ul class="header-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="active" href="enquiry.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="header-phone" href="tel:01707111222">Call 01707 111 222</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="enquiry-page-main">
+    <section class="enquiry-card" aria-labelledby="enquiry-heading">
+      <h1 id="enquiry-heading">Vehicle enquiry</h1>
+      <p>Complete the form below and a member of our team will contact you.</p>
+      <p class="important-note">Fields marked in red are important.</p>
+
+      <form action="#" method="post" class="enquiry-form" novalidate>
+        <div class="form-field">
+          <label for="car">Vehicle</label>
+          <select id="car" name="vehicle">
+            <option value="">Choose a vehicle</option>
+            <option value="Hyundai Tucson Crossover">Hyundai Tucson Crossover</option>
+            <option value="Porsche 911 Coupe">Porsche 911 Coupe</option>
+            <option value="Mercedes-AMG G 63">Mercedes-AMG G 63</option>
+            <option value="Kia Picanto Hatch">Kia Picanto Hatch</option>
+            <option value="BMW 5 Series Sport">BMW 5 Series Sport</option>
+            <option value="BMW 5 Series Saloon">BMW 5 Series Saloon</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="name">Full name <span class="req-red" aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" placeholder="e.g. Dave Smith" required>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email address <span class="req-red" aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="phone">Telephone</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+
+        <div class="form-field">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us what you would like to know..."></textarea>
+        </div>
+
+        <div class="form-checkbox-row">
+          <input type="checkbox" id="updates" name="updates">
+          <label for="updates">Send me occasional offers and updates</label>
+        </div>
+
+        <fieldset class="form-fieldset">
+          <legend>Preferred contact method</legend>
+          <div class="radio-group">
+            <label class="radio-option" for="contact-email">
+              <input type="radio" id="contact-email" name="contact" value="email">
+              <span>Email</span>
+            </label>
+            <label class="radio-option" for="contact-phone">
+              <input type="radio" id="contact-phone" name="contact" value="phone">
+              <span>Phone</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="shadow-btn-light">SUBMIT</button>
+        </div>
+
+        <div id="enquiry-status" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+
+      <p class="response-note">We aim to respond within two working days.</p>
+    </section>
+  </main>
+
+  <footer>
+    Barry's Car Sales · 15 Chipmunk Close, Hatfield, Hertfordshire · Tel: 01707 111 222
+  </footer>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barry's Car Sales - Used Cars in Hatfield</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="showroom.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="shadow-header">
+    <div class="shadow-topbar">
+      <div class="brand-group">
+        <div class="brand-logo-link">
+          <svg class="brand-logo-svg" viewBox="0 0 64 40" width="46" height="29" aria-hidden="true" focusable="false">
+            <path d="M12 24l5-10c1-2 3-3 5-3h20c2 0 4 1 5 3l5 10h4v8h-5a6 6 0 0 1-12 0H21a6 6 0 0 1-12 0H4v-8h8zm6-2h28l-3.5-7h-21L18 22z" fill="currentColor" />
+            <circle cx="15" cy="32" r="3.5" fill="#111315" />
+            <circle cx="49" cy="32" r="3.5" fill="#111315" />
+          </svg>
+          <span class="brand-title">Barry's Car Sales</span>
+        </div>
+        <span class="brand-subtitle">Local quality used cars at sensible prices</span>
+      </div>
+
+      <div class="header-controls">
+        <button type="button" id="toggleVoiceBtn" aria-pressed="false">Voice Read-Aloud: Off</button>
+        <nav aria-label="Main navigation">
+          <ul class="header-nav">
+            <li><a class="active" href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="enquiry.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="header-phone" href="tel:01707111222">Call 01707 111 222</a>
+      </div>
+    </div>
+
+    <div class="shadow-hero-split">
+      <div class="shadow-hero-copy">
+        <h1>Quality used cars, inspected and ready to drive</h1>
+        <p class="shadow-hero-desc">
+          Explore hand-picked hatchbacks, saloons, SUVs, and electric vehicles from Barry's Car Sales.
+        </p>
+        <div class="shadow-hero-actions">
+          <a class="shadow-btn-light" href="enquiry.html?type=viewing">Book a viewing</a>
+          <a class="shadow-btn-dark" href="#cars">View cars</a>
+        </div>
+      </div>
+      <div class="shadow-vertical-rule" aria-hidden="true"></div>
+
+      <div class="shadow-car-panel" aria-label="Featured dark performance car preview">
+        <img
+          class="shadow-car-img shadow-car-front"
+          src="shadow-front.png"
+          alt="Half-front view of a dark charcoal performance car with glowing LED headlight and grille"
+        >
+        <img
+          class="shadow-car-img shadow-car-side"
+          src="shadow-angle.png"
+          alt="Three-quarter side angle view of a dark charcoal performance car with black alloy wheels"
+        >
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="dealer-intro" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Find your next car today</h2>
+      <p>Barry's Car Sales is an independent used-car dealer serving Hatfield and the surrounding area. We stock a changing selection of hatchbacks, family cars, saloons, and electric vehicles at affordable prices.</p>
+    </section>
+
+    <section id="featured-showroom" class="showroom-catalog" aria-labelledby="cars">
+      <div class="showroom-catalog-header">
+        <h3 id="cars">Cars currently available</h3>
+        <p>Hand-picked vehicles inspected and prepared for confident driving at Barry's Car Sales.</p>
+      </div>
+
+      <div class="vehicle-grid-3col" id="vehicle-grid" role="list">
+        <div class="vehicle-tile" role="listitem">
+          <div class="vehicle-tile-top">
+            <span class="vehicle-badge">INSPECTED</span>
+            <span class="vehicle-price-tag">Enquire</span>
+          </div>
+          <div class="vehicle-tile-media">
+            <img src="hyundai-tucson.jpeg" alt="Grey Hyundai Tucson Crossover parked along a scenic road">
+          </div>
+          <div class="vehicle-tile-body">
+            <h4>Hyundai Tucson Crossover</h4>
+            <p class="vehicle-tagline">Practical family crossover ready for road and daily driving</p>
+            <dl class="tile-mini-specs">
+              <div><dt>MILEAGE</dt><dd>28,400 MI</dd></div>
+              <div><dt>TRANSMISSION</dt><dd>AUTO</dd></div>
+              <div><dt>POWER</dt><dd>148 BHP</dd></div>
+            </dl>
+          </div>
+          <div class="vehicle-tile-actions">
+            <button type="button" class="select-vehicle-btn" data-car-id="1">View Details</button>
+          </div>
+        </div>
+
+        <div class="vehicle-tile" role="listitem">
+          <div class="vehicle-tile-top">
+            <span class="vehicle-badge">FEATURED</span>
+            <span class="vehicle-price-tag">Enquire</span>
+          </div>
+          <div class="vehicle-tile-media">
+            <img src="porsche-911.jpeg" alt="Grey Porsche 911 Coupe parked inside a dimly lit garage">
+          </div>
+          <div class="vehicle-tile-body">
+            <h4>Porsche 911 Coupe</h4>
+            <p class="vehicle-tagline">Sculpted performance coupe with sharp handling</p>
+            <dl class="tile-mini-specs">
+              <div><dt>MILEAGE</dt><dd>14,200 MI</dd></div>
+              <div><dt>TRANSMISSION</dt><dd>AUTO</dd></div>
+              <div><dt>POWER</dt><dd>379 BHP</dd></div>
+            </dl>
+          </div>
+          <div class="vehicle-tile-actions">
+            <button type="button" class="select-vehicle-btn" data-car-id="2">View Details</button>
+          </div>
+        </div>
+
+        <div class="vehicle-tile" role="listitem">
+          <div class="vehicle-tile-top">
+            <span class="vehicle-badge">FEATURED</span>
+            <span class="vehicle-price-tag">Enquire</span>
+          </div>
+          <div class="vehicle-tile-media">
+            <img src="mercedes-g63.jpeg" alt="Black Mercedes-AMG G 63 SUV parked in an indoor garage">
+          </div>
+          <div class="vehicle-tile-body">
+            <h4>Mercedes-AMG G 63</h4>
+            <p class="vehicle-tagline">Bold luxury off-roader with commanding presence</p>
+            <dl class="tile-mini-specs">
+              <div><dt>MILEAGE</dt><dd>19,800 MI</dd></div>
+              <div><dt>TRANSMISSION</dt><dd>AUTO</dd></div>
+              <div><dt>POWER</dt><dd>577 BHP</dd></div>
+            </dl>
+          </div>
+          <div class="vehicle-tile-actions">
+            <button type="button" class="select-vehicle-btn" data-car-id="3">View Details</button>
+          </div>
+        </div>
+
+        <div class="vehicle-tile" role="listitem">
+          <div class="vehicle-tile-top">
+            <span class="vehicle-badge">READY TO DRIVE</span>
+            <span class="vehicle-price-tag">Enquire</span>
+          </div>
+          <div class="vehicle-tile-media">
+            <img src="kia-picanto.jpeg" alt="Grey Kia Picanto Hatch parked on grass surrounded by trees">
+          </div>
+          <div class="vehicle-tile-body">
+            <h4>Kia Picanto Hatch</h4>
+            <p class="vehicle-tagline">Compact everyday hatchback built for easy city runs</p>
+            <dl class="tile-mini-specs">
+              <div><dt>MILEAGE</dt><dd>31,500 MI</dd></div>
+              <div><dt>TRANSMISSION</dt><dd>MANUAL</dd></div>
+              <div><dt>POWER</dt><dd>83 BHP</dd></div>
+            </dl>
+          </div>
+          <div class="vehicle-tile-actions">
+            <button type="button" class="select-vehicle-btn" data-car-id="4">View Details</button>
+          </div>
+        </div>
+
+        <div class="vehicle-tile" role="listitem">
+          <div class="vehicle-tile-top">
+            <span class="vehicle-badge">SPORT TRIM</span>
+            <span class="vehicle-price-tag">Enquire</span>
+          </div>
+          <div class="vehicle-tile-media">
+            <img src="bmw-5-sport.jpeg" alt="Gloss black BMW 5 Series Sport saloon parked on a street">
+          </div>
+          <div class="vehicle-tile-body">
+            <h4>BMW 5 Series Sport</h4>
+            <p class="vehicle-tagline">Sleek sport saloon with modern styling and poise</p>
+            <dl class="tile-mini-specs">
+              <div><dt>MILEAGE</dt><dd>22,100 MI</dd></div>
+              <div><dt>TRANSMISSION</dt><dd>AUTO</dd></div>
+              <div><dt>POWER</dt><dd>248 BHP</dd></div>
+            </dl>
+          </div>
+          <div class="vehicle-tile-actions">
+            <button type="button" class="select-vehicle-btn" data-car-id="5">View Details</button>
+          </div>
+        </div>
+
+        <div class="vehicle-tile" role="listitem">
+          <div class="vehicle-tile-top">
+            <span class="vehicle-badge">EXECUTIVE</span>
+            <span class="vehicle-price-tag">Enquire</span>
+          </div>
+          <div class="vehicle-tile-media">
+            <img src="bmw-5-saloon.jpeg" alt="Black BMW 5 Series Saloon parked on a paved driveway">
+          </div>
+          <div class="vehicle-tile-body">
+            <h4>BMW 5 Series Saloon</h4>
+            <p class="vehicle-tagline">Refined executive saloon for smooth long-distance comfort</p>
+            <dl class="tile-mini-specs">
+              <div><dt>MILEAGE</dt><dd>26,900 MI</dd></div>
+              <div><dt>TRANSMISSION</dt><dd>AUTO</dd></div>
+              <div><dt>POWER</dt><dd>188 BHP</dd></div>
+            </dl>
+          </div>
+          <div class="vehicle-tile-actions">
+            <button type="button" class="select-vehicle-btn" data-car-id="6">View Details</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Barry's Car Sales · 15 Chipmunk Close, Hatfield, Hertfordshire · Tel: 01707 111 222
+  </footer>
+
+  <div id="carDetailsModal" class="showroom-modal" aria-hidden="true" aria-modal="true" role="dialog" aria-labelledby="modalCarTitle">
+    <div class="showroom-modal__backdrop" data-close-modal></div>
+
+    <div class="showroom-modal__dialog">
+      <button type="button" class="showroom-modal__close" aria-label="Close vehicle details" data-close-modal>
+        &times;
+      </button>
+
+      <div class="showroom-modal__grid">
+        <div class="showroom-modal__stage">
+          <div class="showroom-modal__header">
+            <span class="showroom-modal__eyebrow" id="modalCarCategory">SUV • 2.0L FWD / AWD</span>
+            <h2 class="showroom-modal__title" id="modalCarTitle">Hyundai Tucson</h2>
+            <p class="showroom-modal__price" id="modalCarPrice">Enquire for Price</p>
+            <p id="modalCarSummary" class="showroom-modal__summary"></p>
+          </div>
+
+          <div class="car-hero-wrapper">
+            <div class="car-hero-ambient"></div>
+            <img id="modalSideImg" src="" alt="" class="car-hero-img">
+            <div class="car-ground-shadow"></div>
+          </div>
+
+          <p class="showroom-modal__desc" id="modalCarDesc"></p>
+          <p id="voiceCaptionBar" class="voice-caption-bar" aria-live="polite"></p>
+        </div>
+
+        <div class="showroom-modal__sidebar">
+          <div class="modal-overhead-stage">
+            <span class="modal-overhead-stage__label">OVERHEAD PROFILE</span>
+            <div class="modal-overhead-stage__frame overhead-callout-box" id="modalOverheadStage">
+              <img id="modalTopImg" src="" alt="" class="overhead-img">
+              <div class="overhead-callouts" id="modalOverheadCallouts" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <ul class="spec-grid" id="modalSpecList"></ul>
+
+          <div class="showroom-modal__actions">
+            <a href="enquiry.html" id="modalEnquireBtn" class="btn-gold">Enquire About This Vehicle</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+```[cite: 3, 5]
+
+Save with `Ctrl + S`, open `index.html` in your browser, and press `Ctrl + F5` before checking WAVE.
